@@ -1,0 +1,21 @@
+# Environment variables & local audit logs
+.env
+.env.local
+.x_civic_audit.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+venv/
+src/*.egg-info/
+
+# Private collaboration notes; keep them local to the Codex/Antigravity workflow.
+ANTIGRAVITY_REPORT.md
+GROK_HANDOFF.md
+GROK_REVIEW_FIXES.md
+JOINT_REVIEW.md
